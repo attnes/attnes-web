@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4eee5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#202934" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Attnees — Un espacio para pensar">
+  <meta property="og:description" content="Aprende, reflexiona y comparte tus ideas.">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="theme-init.js"></script>
+  <meta name="description" content="Attnees: un espacio para aprender, reflexionar y compartir ideas.">
+  <title>Attnees — Un espacio para pensar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="topbar" id="topbar">
+  <header class="header">
+    <a class="logo" href="#inicio" aria-label="Attnees, inicio">attnees<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#reflexiones">Reflexiones</a><a href="#aprende">Aprende</a><a href="#preguntate">Pregúntate</a><a href="#comunidad">Comunidad</a><a href="#biblioteca">Biblioteca</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema" aria-pressed="false">☾</button>
+      <a class="tiktok-link" href="https://www.tiktok.com/@attnees" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+      <button class="icon-button menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menú móvil">
+    <a href="#inicio">Inicio</a><a href="#reflexiones">Reflexiones</a><a href="#aprende">Aprende</a><a href="#preguntate">Pregúntate</a><a href="#comunidad">Comunidad</a><a href="#mi-espacio">Mi espacio</a><a href="#biblioteca">Biblioteca</a><a href="#sugerencias">Sugerencias</a>
+  </nav>
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">UN ESPACIO PARA PENSAR</p>
+        <h1>Descubre nuevas<br>perspectivas.</h1>
+        <p class="hero-subtitle">Aprende, reflexiona y comparte tus ideas.</p>
+        <p class="hero-motto">No se trata de tener todas las respuestas, sino de aprender a hacer mejores preguntas.</p>
+        <a class="primary-button" href="#explora">Explorar Attnees <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="book"><i></i><i></i><i></i></div><span class="spark spark-one">✳</span><span class="spark spark-two">✧</span></div>
+    </section>
+
+    <section class="section" id="explora">
+      <div class="section-heading"><div><p class="eyebrow">CONOCE EL ESPACIO</p><h2>Explora Attnees</h2></div><p>Un lugar para descubrir, aprender y compartir.</p></div>
+      <div class="explore-grid">
+                <a class="explore-card" href="#reflexiones"><span class="explore-icon">▤</span><strong>Reflexiones</strong><small>Ideas para pensar</small></a>
+        <a class="explore-card" href="#aprende"><span class="explore-icon">✿</span><strong>Aprende</strong><small>Conocimiento explicado</small></a>
+        <a class="explore-card" href="#preguntate"><span class="explore-icon">✧</span><strong>Pregúntate</strong><small>Nuevas perspectivas</small></a>
+        <a class="explore-card" href="#comunidad"><span class="explore-icon">♧</span><strong>Comunidad</strong><small>Aprendemos juntos</small></a>
+        <a class="explore-card" href="#mi-espacio"><span class="explore-icon">♡</span><strong>Mi espacio</strong><small>Tu espacio personal</small></a>
+        <a class="explore-card" href="#biblioteca"><span class="explore-icon">❖</span><strong>Biblioteca</strong><small>Para seguir explorando</small></a>
+      </div>
+    </section>
+
+    <section class="section" id="reflexiones">
+      <div class="section-heading"><div><p class="eyebrow">LEE Y REFLEXIONA</p><h2>Reflexiones</h2></div><p>Textos para detenernos, observar y descubrir otras perspectivas.</p></div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Buscar una reflexión..." aria-label="Buscar una reflexión"></label>
+      <div class="article-grid" id="articleGrid">
+      </div>
+      <p class="no-results" id="noResults" hidden>No encontré reflexiones con esa búsqueda. Prueba con otra palabra.</p>
+      <p class="small-note">Pronto se irán sumando más reflexiones.</p>
+    <div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+
+    <section class="section" id="aprende">
+      <div class="section-heading"><div><p class="eyebrow">CONOCIMIENTO PARA LA VIDA</p><h2>Aprende</h2></div><p>Explicaciones sencillas, ejemplos cotidianos, preguntas y recomendaciones para profundizar.</p></div>
+      <div class="two-columns">
+        <article class="learn-card"><span class="tag">CONTENIDO DEL CREADOR</span><div class="large-symbol">✦</div><h3>Aprende con Attnees</h3><p>Conocimientos que tú preparas y compartes con la comunidad.</p><ul><li>Psicología</li><li>Filosofía</li><li>Desarrollo personal</li></ul><small>Explicación · Ejemplo cotidiano · Pregunta · Para profundizar</small></article>
+        <article class="learn-card community-card"><span class="tag">APORTACIONES DE USUARIOS</span><div class="large-symbol">❋</div><h3>Aprendemos juntos</h3><p>Un espacio para descubrir lo que otras personas han aprendido y quieren compartir.</p><ul><li>Descubrimientos y experiencias</li><li>Ideas y explicaciones personales</li><li>Libros y recursos recomendados</li></ul><small>Las aportaciones se revisarán antes de publicarse.</small></article>
+      </div>
+      <div class="topic-pills"><span>Psicología</span><span>Filosofía</span><span>Desarrollo personal</span></div>
+      <div class="article-grid">
+        <article class="article-card"><span class="tag">PSICOLOGÍA</span><h3>¿Qué estudia la psicología?</h3><p>Una introducción al estudio de los procesos mentales y el comportamiento humano.</p><p class="small-note">Ejemplo: observar qué pensamientos y emociones aparecen antes de una exposición.</p></article>
+        <article class="article-card"><span class="tag">FILOSOFÍA</span><h3>¿Qué significa vivir bien?</h3><p>Una pregunta para explorar nuestras decisiones, valores y maneras de entender la vida.</p><p class="small-note">Pregúntate: ¿cómo sabes que una decisión está de acuerdo con lo que valoras?</p></article>
+        <article class="article-card"><span class="tag">DESARROLLO PERSONAL</span><h3>Los hábitos y los pequeños pasos</h3><p>Cómo convertir una intención general en una acción concreta y realista.</p><p class="small-note">Ejemplo: leer dos páginas después del desayuno, en lugar de proponerte simplemente leer más.</p></article>
+      </div>
+    <div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+
+    <section class="section question-section" id="preguntate"><p class="eyebrow">HAZ UNA PAUSA</p><h2>Pregúntate</h2><div class="question-box"><p id="questionText">¿Qué idea has cambiado de opinión después de aprender algo nuevo?</p><button class="secondary-button" id="nextQuestion">Otra pregunta ↻</button></div><p class="small-note">Pronto podrás guardar tus respuestas en tu espacio privado.</p><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+
+    <section class="section" id="comunidad"><div class="section-heading"><div><p class="eyebrow">IDEAS QUE SE ENCUENTRAN</p><h2>Comunidad</h2></div></div><article class="plain-card"><h3>Aprender también es compartir.</h3><p>Muy pronto podrás publicar pensamientos, compartir aprendizajes, comentar y conversar con otras personas. Las publicaciones se revisarán antes de aparecer.</p><span class="tag">PRÓXIMAMENTE</span></article><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+
+    <section class="section" id="mi-espacio"><div class="section-heading"><div><p class="eyebrow">UN LUGAR SOLO PARA TI</p><h2>Mi espacio</h2></div></div><article class="plain-card"><h3>Tu diario, tus ideas, tu privacidad.</h3><p>Podrás guardar escritos personales y decidir si deseas compartir alguno en la comunidad. Nada se compartirá automáticamente.</p><span class="tag">PRÓXIMAMENTE</span></article><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+
+    <section class="section" id="biblioteca"><div class="section-heading"><div><p class="eyebrow">PARA SEGUIR EXPLORANDO</p><h2>Biblioteca</h2></div></div><div class="article-grid"><article class="article-card"><span class="tag">PSICOLOGÍA</span><h3>Lecturas para comprender la mente</h3><p>Libros, autores y recursos que podrás reunir y recomendar.</p></article><article class="article-card"><span class="tag">FILOSOFÍA</span><h3>Ideas que vale la pena explorar</h3><p>Una colección de lecturas y preguntas para seguir aprendiendo.</p></article></div><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+
+    <section class="section" id="sugerencias"><div class="section-heading"><div><p class="eyebrow">TU VOZ TAMBIÉN CUENTA</p><h2>Sugerencias</h2></div></div><form class="plain-card suggestion-form" id="suggestionForm"><label>¿Qué quieres compartir?<select id="suggestionType" name="tipo"><option>Una nueva idea</option><option>Una mejora para la página</option><option>Un tema que te gustaría aprender</option><option>Reportar un problema</option></select></label><label>Tu mensaje<textarea id="suggestionText" name="mensaje" required minlength="5" maxlength="1000" rows="4" placeholder="Escribe tu sugerencia..."></textarea></label><button class="primary-button" type="submit">Enviar →</button><p class="small-note" id="formNote" role="status" aria-live="polite">Tu opinión ayuda a mejorar Attnees. Por ahora el envío está en preparación; mientras tanto, escríbeme por TikTok @attnees.</p></form><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+
+    
+  </main>
+  <footer class="footer"><a class="logo" href="#inicio">attnees<span>.</span></a><p>Aprende · Reflexiona · Comparte</p><small>No se trata de tener todas las respuestas, sino de aprender a hacer mejores preguntas.</small><a href="https://www.tiktok.com/@attnees" target="_blank" rel="noopener noreferrer">TikTok @attnees ↗</a></footer>
+  <nav class="bottom-nav" aria-label="Accesos rápidos"><a href="#inicio"><b>⌂</b><small>Inicio</small></a><a href="#reflexiones"><b>▤</b><small>Reflexiones</small></a><a href="#aprende"><b>✿</b><small>Aprende</small></a><a href="#comunidad"><b>♧</b><small>Comunidad</small></a><a href="#mi-espacio"><b>♡</b><small>Mi espacio</small></a></nav>
+  <div class="reader" id="reader" aria-hidden="true"><article class="reader-card" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><button class="close-reader" id="closeReader" type="button" aria-label="Cerrar">×</button><span class="tag">REFLEXIÓN ATTNEES</span><h2 id="readerTitle"></h2><div class="reader-body" id="readerBody"></div></article></div>
+  <script src="reflexiones.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
