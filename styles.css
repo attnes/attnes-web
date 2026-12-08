@@ -28,3 +28,8 @@ body.no-scroll{overflow:hidden}
 .back-explore .secondary-button:hover{transform:translateY(-2px);border-color:var(--accent)}
 .question-section .back-explore{margin-top:18px}
 @media(max-width:760px){.back-explore{justify-content:center}}
+
+.soon-pill{display:inline-block;align-self:flex-start;margin-top:12px;padding:5px 10px;border-radius:999px;background:var(--surface2);color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.09em}
+.explore-card .soon-pill{align-self:center;margin-top:8px}
+.section-heading .soon-pill{margin:0;align-self:center}
+.suggestion-form select:disabled,.suggestion-form textarea:disabled,.suggestion-form button:disabled{opacity:.6;cursor:not-allowed}

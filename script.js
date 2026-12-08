@@ -49,14 +49,7 @@
   }
 
   /* ---------- Preguntas aleatorias ---------- */
-  const questions = [
-    '¿Qué idea has cambiado de opinión después de aprender algo nuevo?',
-    '¿Qué pequeño hábito podría mejorar tu día a día?',
-    '¿Cuándo fue la última vez que escuchaste una opinión diferente a la tuya?',
-    '¿Qué significa para ti vivir de una manera consciente?',
-    '¿Qué te gustaría comprender mejor del mundo?',
-    '¿Qué estás dando por hecho sin haberte detenido a cuestionarlo?'
-  ];
+  const questions = (window.PREGUNTAS && window.PREGUNTAS.length) ? window.PREGUNTAS : ['¿Qué idea has cambiado de opinión después de aprender algo nuevo?', '¿Qué pequeño hábito podría mejorar tu día a día?'];
   const questionText = $('questionText');
   questionText.setAttribute('aria-live', 'polite');
   $('nextQuestion').addEventListener('click', () => {
