@@ -1,10 +1,14 @@
-ATTNEES — ARCHIVO PARA CLOUDFLARE PAGES (SUBIDA DIRECTA)
+ATTNEES — QUE ARCHIVO CAMBIO PARA QUE
 
-1. Cloudflare > Workers & Pages > Create application > Pages > Direct Upload.
-2. Nombre sugerido: attnees-web  ->  https://attnees-web.pages.dev
-3. Sube este ZIP (index.html debe quedar en la raiz) y pulsa Deploy.
+Carpeta contenido/  (aqui cambias tus textos; cada archivo tiene instrucciones al inicio)
+  contenido/reflexiones.js  -> tus reflexiones y enlaces de TikTok
+  contenido/preguntas.js    -> las preguntas de "Pregúntate"
+  contenido/aprende.js      -> las lecciones de "Aprende"
+  contenido/biblioteca.js   -> libros y enlaces recomendados
 
-Para agregar o editar reflexiones: abre reflexiones.js (las instrucciones estan al inicio del archivo).
+Fuera de la carpeta:
+  index.html  -> textos fijos de la pagina (titulos, avisos, pie de pagina)
+  styles.css  -> colores y diseño
+  script.js   -> funcionamiento (normalmente no se toca)
 
-Aun no funciona (requiere base de datos, p. ej. Supabase): cuentas, comentarios,
-diario privado, envio real de sugerencias y panel de administracion.
+Pagina publicada con GitHub Pages.

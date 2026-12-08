@@ -33,3 +33,8 @@ body.no-scroll{overflow:hidden}
 .explore-card .soon-pill{align-self:center;margin-top:8px}
 .section-heading .soon-pill{margin:0;align-self:center}
 .suggestion-form select:disabled,.suggestion-form textarea:disabled,.suggestion-form button:disabled{opacity:.6;cursor:not-allowed}
+
+.topic-pill{border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:7px 12px;border-radius:30px;font:inherit;font-size:12px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.topic-pill:hover{border-color:var(--accent)}
+.topic-pill[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.article-card .text-link{display:inline-block;margin-top:12px}

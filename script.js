@@ -133,6 +133,50 @@
     }
   });
 
+  /* ---------- Aprende (se genera desde contenido/aprende.js) ---------- */
+  const lecciones = window.APRENDE || [];
+  const temas = [...new Set(lecciones.map((l) => l.tema).filter(Boolean))];
+  const listaTemas = $('listaTemas');
+  temas.forEach((t) => listaTemas.append(el('li', '', t)));
+
+  const aprendeGrid = $('aprendeGrid');
+  const pills = $('topicPills');
+  let temaActivo = null;
+  const lessonCards = lecciones.map((l) => {
+    const card = el('article', 'article-card');
+    card.append(el('span', 'tag', (l.tema || '').toUpperCase()), el('h3', '', l.titulo), el('p', '', l.explicacion));
+    if (l.ejemplo) card.append(el('p', 'small-note', 'Ejemplo: ' + l.ejemplo));
+    if (l.pregunta) card.append(el('p', 'small-note', 'Pregúntate: ' + l.pregunta));
+    aprendeGrid.append(card);
+    return { tema: l.tema, card };
+  });
+  const pillButtons = temas.map((t) => {
+    const b = el('button', 'topic-pill', t);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', 'false');
+    b.addEventListener('click', () => {
+      temaActivo = temaActivo === t ? null : t;
+      pillButtons.forEach((x) => x.setAttribute('aria-pressed', String(x.textContent === temaActivo)));
+      lessonCards.forEach((x) => { x.card.hidden = temaActivo !== null && x.tema !== temaActivo; });
+    });
+    pills.append(b);
+    return b;
+  });
+
+  /* ---------- Biblioteca (se genera desde contenido/biblioteca.js) ---------- */
+  const bibGrid = $('bibliotecaGrid');
+  (window.BIBLIOTECA || []).forEach((r) => {
+    const card = el('article', 'article-card');
+    card.append(el('span', 'tag', r.etiqueta || 'RECURSO'), el('h3', '', r.titulo), el('p', '', r.descripcion));
+    if (/^https?:\/\//.test(r.enlace || '')) {
+      const a = el('a', 'text-link', 'Abrir enlace ↗');
+      a.href = r.enlace; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      card.append(a);
+    }
+    if (r.proximamente) card.append(el('span', 'soon-pill', 'PRÓXIMAMENTE'));
+    bibGrid.append(card);
+  });
+
   /* ---------- Formulario de sugerencias (aún sin envío real) ---------- */
   $('suggestionForm').addEventListener('submit', (event) => {
     event.preventDefault();
