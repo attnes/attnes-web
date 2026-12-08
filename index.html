@@ -73,15 +73,11 @@
     <section class="section" id="aprende">
       <div class="section-heading"><div><p class="eyebrow">CONOCIMIENTO PARA LA VIDA</p><h2>Aprende</h2></div><p>Explicaciones sencillas, ejemplos cotidianos, preguntas y recomendaciones para profundizar.</p></div>
       <div class="two-columns">
-        <article class="learn-card"><span class="tag">CONTENIDO DEL CREADOR</span><div class="large-symbol">✦</div><h3>Aprende con Attnees</h3><p>Conocimientos que tú preparas y compartes con la comunidad.</p><ul><li>Psicología</li><li>Filosofía</li><li>Desarrollo personal</li></ul><small>Explicación · Ejemplo cotidiano · Pregunta · Para profundizar</small></article>
+        <article class="learn-card"><span class="tag">CONTENIDO DEL CREADOR</span><div class="large-symbol">✦</div><h3>Aprende con Attnees</h3><p>Conocimientos que tú preparas y compartes con la comunidad.</p><ul id="listaTemas"></ul><small>Explicación · Ejemplo cotidiano · Pregunta · Para profundizar</small></article>
         <article class="learn-card community-card"><span class="tag">PRÓXIMAMENTE</span><div class="large-symbol">❋</div><h3>Aprendemos juntos</h3><p>Un espacio para descubrir lo que otras personas han aprendido y quieren compartir.</p><ul><li>Descubrimientos y experiencias</li><li>Ideas y explicaciones personales</li><li>Libros y recursos recomendados</li></ul><small>Muy pronto podrás compartir lo que aprendes.</small></article>
       </div>
-      <div class="topic-pills"><span>Psicología</span><span>Filosofía</span><span>Desarrollo personal</span></div>
-      <div class="article-grid">
-        <article class="article-card"><span class="tag">PSICOLOGÍA</span><h3>¿Qué estudia la psicología?</h3><p>Una introducción al estudio de los procesos mentales y el comportamiento humano.</p><p class="small-note">Ejemplo: observar qué pensamientos y emociones aparecen antes de una exposición.</p></article>
-        <article class="article-card"><span class="tag">FILOSOFÍA</span><h3>¿Qué significa vivir bien?</h3><p>Una pregunta para explorar nuestras decisiones, valores y maneras de entender la vida.</p><p class="small-note">Pregúntate: ¿cómo sabes que una decisión está de acuerdo con lo que valoras?</p></article>
-        <article class="article-card"><span class="tag">DESARROLLO PERSONAL</span><h3>Los hábitos y los pequeños pasos</h3><p>Cómo convertir una intención general en una acción concreta y realista.</p><p class="small-note">Ejemplo: leer dos páginas después del desayuno, en lugar de proponerte simplemente leer más.</p></article>
-      </div>
+      <div class="topic-pills" id="topicPills" role="group" aria-label="Filtrar por tema"></div>
+      <div class="article-grid" id="aprendeGrid"></div>
     <div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
 
     <section class="section question-section" id="preguntate"><p class="eyebrow">HAZ UNA PAUSA</p><h2>Pregúntate</h2><div class="question-box"><p id="questionText">¿Qué idea has cambiado de opinión después de aprender algo nuevo?</p><button class="secondary-button" id="nextQuestion">Otra pregunta ↻</button></div><p class="small-note">Pronto podrás guardar tus respuestas en tu espacio privado.</p><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
@@ -90,7 +86,7 @@
 
     <section class="section" id="mi-espacio"><div class="section-heading"><div><p class="eyebrow">UN LUGAR SOLO PARA TI</p><h2>Mi espacio</h2></div></div><article class="plain-card"><h3>Tu diario, tus ideas, tu privacidad.</h3><p>Podrás guardar escritos personales y decidir si deseas compartir alguno en la comunidad. Nada se compartirá automáticamente.</p><span class="tag">PRÓXIMAMENTE</span></article><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
 
-    <section class="section" id="biblioteca"><div class="section-heading"><div><p class="eyebrow">PARA SEGUIR EXPLORANDO</p><h2>Biblioteca</h2></div></div><div class="article-grid"><article class="article-card"><span class="tag">RECURSOS</span><h3>Libros y enlaces que te pueden ayudar</h3><p>Una selección de libros y enlaces recomendados para pensar, aprender y crecer.</p><span class="soon-pill">PRÓXIMAMENTE</span></article></div><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
+    <section class="section" id="biblioteca"><div class="section-heading"><div><p class="eyebrow">PARA SEGUIR EXPLORANDO</p><h2>Biblioteca</h2></div></div><div class="article-grid" id="bibliotecaGrid"></div><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
 
     <section class="section" id="sugerencias"><div class="section-heading"><div><p class="eyebrow">TU VOZ TAMBIÉN CUENTA</p><h2>Sugerencias</h2></div><span class="soon-pill">PRÓXIMAMENTE</span></div><form class="plain-card suggestion-form" id="suggestionForm"><label>¿Qué quieres compartir?<select id="suggestionType" name="tipo" disabled><option>Una nueva idea</option><option>Una mejora para la página</option><option>Un tema que te gustaría aprender</option><option>Reportar un problema</option></select></label><label>Tu mensaje<textarea id="suggestionText" name="mensaje" required minlength="5" maxlength="1000" rows="4" disabled placeholder="Escribe tu sugerencia..."></textarea></label><button class="primary-button" type="submit" disabled>Próximamente</button><p class="small-note" id="formNote" role="status" aria-live="polite">Muy pronto podrás enviar tus ideas desde aquí. Mientras tanto, escríbeme por TikTok @attnees.</p></form><div class="back-explore"><a class="secondary-button" href="#explora"><span aria-hidden="true">↑</span> Volver a Explorar</a></div></section>
 
@@ -99,8 +95,10 @@
   <footer class="footer"><a class="logo" href="#inicio">attnees<span>.</span></a><p>Aprende · Reflexiona · Comparte</p><small>No se trata de tener todas las respuestas, sino de aprender a hacer mejores preguntas.</small><a href="https://www.tiktok.com/@attnees" target="_blank" rel="noopener noreferrer">TikTok @attnees ↗</a></footer>
   <nav class="bottom-nav" aria-label="Accesos rápidos"><a href="#inicio"><b>⌂</b><small>Inicio</small></a><a href="#reflexiones"><b>▤</b><small>Reflexiones</small></a><a href="#aprende"><b>✿</b><small>Aprende</small></a><a href="#comunidad"><b>♧</b><small>Comunidad</small></a><a href="#mi-espacio"><b>♡</b><small>Mi espacio</small></a></nav>
   <div class="reader" id="reader" aria-hidden="true"><article class="reader-card" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><button class="close-reader" id="closeReader" type="button" aria-label="Cerrar">×</button><span class="tag">REFLEXIÓN ATTNEES</span><h2 id="readerTitle"></h2><div class="reader-body" id="readerBody"></div></article></div>
-  <script src="preguntas.js"></script>
-  <script src="reflexiones.js"></script>
+  <script src="contenido/preguntas.js"></script>
+  <script src="contenido/reflexiones.js"></script>
+  <script src="contenido/aprende.js"></script>
+  <script src="contenido/biblioteca.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
